@@ -1,0 +1,1 @@
+It's amazing, I can add footer for my blog.
